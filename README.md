@@ -531,7 +531,7 @@ footer
 
 
 ## OUTPUT:
-![alt text](image.png)
+![alt text](image-1.png)
 ![alt text](<Screenshot (9).png>)
 ![alt text](<Screenshot (10).png>)
 ![alt text](<Screenshot (11).png>)
