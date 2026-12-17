@@ -1,0 +1,73 @@
+body
+{
+
+    background-image: url("restaurant.jpeg");
+    background-position: center;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+nav
+{
+    background-color: purple;
+    padding: 10px;
+    text-align: center;
+    position:fixed;
+    top:0;
+    left:0;
+    width: 100%;
+
+}
+nav a
+{
+    color:white;
+    margin: 30px;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.food h1
+{
+    color:skyblue;
+    font-size: 40px;
+    margin: 30px;
+}
+
+.menu-item
+{
+    background-color: white;
+    display: inline-block;
+    width: 170px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid purple;
+    height: 380px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color:skyblue;
+
+}
+
+.menu-item img
+{
+    width: 170px;
+    height: 190px;
+    border-radius: 12px;
+
+}
+.menu-item h2
+{
+    color:purple;
+}
+
+footer
+{
+    background-color: purple;
+    color: white;
+    text-align: center;
+    position:fixed;
+    bottom:0;
+    height: 50px;
+    width: 100%;
+    left:0;
+}
