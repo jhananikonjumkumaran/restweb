@@ -52,7 +52,7 @@ Publish the website in Localhost.
 
             <div class="content">
 
-            <h2>GERMAN RESTAURANT</h2>
+            <h2>MEXICO RESTAURANT</h2>
 
             <p><b>Welcome to our restaurant!
             </b>
