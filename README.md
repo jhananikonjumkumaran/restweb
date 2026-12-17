@@ -43,7 +43,7 @@ Publish the website in Localhost.
                <a href="contact.html">CONTACT</a>
             </nav>
             
-            <h1>German delicioso</h1>
+            <h1>MEXICAN DELICIOSO</h1>
         
         <div class="container">
              <div class="image">
